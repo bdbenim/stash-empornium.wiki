@@ -1,6 +1,4 @@
-## Installation
-
-### Docker
+## Docker
 
 It is recommended to use Docker to run stash-empornium rather than directly running the Python files, as this minimizes issues with dependencies. The following commands can be used to download the image and run the container:
 
@@ -27,7 +25,7 @@ as stash sees it:
 
 ![Screenshot illustrating the file info tab of a scene in stash](https://github.com/bdbenim/stash-empornium/assets/97994155/2491dfee-fbbf-405f-96cc-0759a8bd0062)
 
-### Docker Compose
+## Docker Compose
 
 The preferred method of installation for stash-empornium is using Docker Compose. This enables bundling Redis with stash-empornium, which is an optional but useful feature.
 
@@ -55,11 +53,11 @@ docker compose up
 
 This will pull the latest images of stash-empornium and redis and run them with the settings defined in `compose.yaml`, namely the port and path mappings. These must be configured in the same way as described above to suit your setup.
 
-### Without Using Docker
+## Without Using Docker
 
 The backend can also be run directly by installing its dependencies and running the python script.
 
-#### Backend Dependencies
+### Backend Dependencies
 
 - Python3
   - flask
@@ -91,7 +89,7 @@ pip install -r requirements.txt
 sudo apt-get install -y ffmpeg mktorrent mediainfo
 ```
 
-### Windows
+## Windows
 
 Currently, Windows is not well supported by stash-empornium. This will hopefully change in the future, but for now, it is recommended to use Linux. If you are not able to run this app on a Linux machine, then your best chance of success will be to use the [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
