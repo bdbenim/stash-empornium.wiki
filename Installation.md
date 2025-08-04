@@ -75,7 +75,7 @@ The backend can also be run directly by installing its dependencies and running 
   - waitress (optional)
   - redis (optional)
 - ffmpeg
-- mktorrent
+- mktorrent **or** [mkbrr](https://github.com/autobrr/mkbrr)
 - mediainfo (optional)
 
 As you can see, there is a relatively long list of dependencies, which is why using Docker is recommended. If installing directly on your machine, it may be wise to use a [virtual environment](https://docs.python.org/3/library/venv.html) to prevent conflicts with existing python modules on your system.
